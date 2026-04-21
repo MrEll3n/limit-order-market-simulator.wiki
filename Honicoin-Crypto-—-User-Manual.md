@@ -1,5 +1,3 @@
-# Honicoin Crypto — User Manual
- 
 ## Table of Contents
  
 - [About](#about)
