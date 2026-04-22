@@ -33,7 +33,7 @@ Before we dive into the vast world of stock trading, best price hunting and grap
  
 To create an account, go to https://honicoin.site/register where you may insert your email and password with verification and continue with the registration process.
  
-![Figure 1: Register page preview](user_manual/img/register_page_preview.png)
+![Figure 1: Register page preview](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/register_page_preview.png)
  
 You will then be redirected to the login page, where you may continue to sign in.
  
@@ -43,7 +43,7 @@ You will then be redirected to the login page, where you may continue to sign in
  
 Every important action is done in the dashboard below.
  
-![Figure 2: Dashboard preview](user_manual/img/Dashbord_preview.png)
+![Figure 2: Dashboard preview](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/Dashbord_preview.png)
  
 > Overview of Honicoin Crypto Dashboard showing various panels containing trading information.
  
@@ -64,7 +64,7 @@ It provides an overview of the market's ongoing activity, showing the prices and
 | **Bid price** | The highest price that buyers are willing to pay for a stock |
 | **Ask price** | The lowest price that sellers are willing to accept for a stock |
  
-![Figure 3: Active Orders](user_manual/img/active_orders_preview.png)
+![Figure 3: Active Orders](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/active_orders_preview.png)
  
 ---
  
@@ -82,7 +82,7 @@ Use the **Product switch** to change to a different product to trade.
  
 Use this chart to track market trends and time your entries and exits. The closer the bid and ask prices are to each other, the higher the liquidity in the market.
  
-![Figure 4: Price Chart](user_manual/img/price_chart_preview.png)
+![Figure 4: Price Chart](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/price_chart_preview.png)
  
 > Price Chart showing last hour of price changes.
  
@@ -110,7 +110,7 @@ In the bottom middle you can find logs with details of your previous orders:
 | **Status** | Order status |
 | **Time** | Time of the order |
  
-![Figure 5: Order History](user_manual/img/order_history_preview.png)
+![Figure 5: Order History](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/order_history_preview.png)
  
 > Order History filled with cancelled orders.
  
@@ -124,7 +124,8 @@ This section contains the tools needed to interact with the market:
 - **Side toggle** — switch between Buy and Sell
 - **Price** — set your desired price
 - **Quantity** — set number of shares
-![Figure 6: Trading Panel](user_manual/img/trading_panel_preview.png)
+
+![Figure 6: Trading Panel](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/trading_panel_preview.png)
  
 ---
  
@@ -135,7 +136,8 @@ The top panel displays:
 - **Balance** — your current funds available for buying stocks
 - **Portfolio** — your current stocks' value based on Mid Price
 - **User dropdown** — contains email, theme switch, language switch and logout button
-![Figure 7: Top Panel](user_manual/img/top_panel_preview.png)
+
+![Figure 7: Top Panel](https://raw.githubusercontent.com/MrEll3n/limit-order-market-simulator/refs/heads/main/docs/user_manual/img/top_panel_preview.png)
  
 ---
  
