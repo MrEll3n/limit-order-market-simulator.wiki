@@ -1,22 +1,3 @@
-## Table of Contents
- 
-- [About](#about)
-- [Getting Started](#getting-started)
-- [Dashboard](#dashboard)
-  - [Active Orders](#active-orders)
-  - [Price Chart](#price-chart)
-  - [Trading Details](#trading-details)
-  - [Order History](#order-history)
-  - [Trading Panel](#trading-panel)
-  - [Top Panel](#top-panel)
-- [Tips for Using the Simulator](#tips-for-using-the-simulator)
-- [Using Python Agent](#using-python-agent)
-  - [handle_market_data Method](#handle_market_data-method)
-  - [trade Method](#trade-method)
-  - [Agent Deploy](#agent-deploy)
-  - [Other Ways to Trade with Agent](#other-ways-to-trade-with-agent)
----
- 
 ## About
  
 Welcome to Honicoin Crypto, a trading simulator designed to mimic a realistic experience of market mechanics.
